@@ -46,11 +46,11 @@ export const adminRouter = AdminJSExpress.buildAuthenticatedRouter(
     resave: false,
     saveUninitialized: true,
     secret: process.env.ADMINJS_SESSION_SECRET!,
-    cookie: {
-      httpOnly: true,
-      secure: process.env.NODE_ENV === 'production',
-      sameSite: 'lax'
-    },
+    // TODO - breaks prod, need to research
+    // cookie: {
+    //   httpOnly: process.env.NODE_ENV === 'production',
+    //   secure: process.env.NODE_ENV === 'production'
+    // },
     store: new MongoDBStore({
       uri: process.env.MONGODB_URI!,
       collection: 'sessionsForAdminJS'
