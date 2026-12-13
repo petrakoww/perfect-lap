@@ -19,7 +19,7 @@ export const adminRouter = AdminJSExpress.buildAuthenticatedRouter(
 
       const user = await User.findOne(
         { email },
-        { password: 1, role: 1 }
+        { email: 1, password: 1, role: 1 }
       ).lean()
 
       if (
@@ -28,10 +28,14 @@ export const adminRouter = AdminJSExpress.buildAuthenticatedRouter(
       ) {
         const matched = await bcrypt.compare(pass, user.password)
         if (matched) {
-          return user
+          return {
+            id: user._id.toString(),
+            email: user.email,
+            title: user.role
+          }
         }
       }
-      return false
+      return null
     },
     cookieName: 'perfect_lap_admin_dashboard',
     cookiePassword: `${process.env.ADMINJS_COOKIE_PASSWORD}`
@@ -42,11 +46,11 @@ export const adminRouter = AdminJSExpress.buildAuthenticatedRouter(
     resave: false,
     saveUninitialized: true,
     secret: process.env.ADMINJS_SESSION_SECRET!,
-    // TODO - breaks prod, need to research
-    // cookie: {
-    //   httpOnly: process.env.NODE_ENV === 'production',
-    //   secure: process.env.NODE_ENV === 'production'
-    // },
+    cookie: {
+      httpOnly: true,
+      secure: process.env.NODE_ENV === 'production',
+      sameSite: 'lax'
+    },
     store: new MongoDBStore({
       uri: process.env.MONGODB_URI!,
       collection: 'sessionsForAdminJS'

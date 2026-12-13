@@ -354,7 +354,8 @@ const options: AdminJSOptions = {
     favicon: getAdminPanelFavIconUrl()
   },
 
-  rootPath: '/admin'
+  rootPath: '/admin',
+  logoutPath: '/admin/logout',
 }
 
 export const adminOptions = new AdminJS(options)
