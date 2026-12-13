@@ -27,7 +27,7 @@ const userSchema = new Schema<IUser>(
     versionKey: false,
     timestamps: {
       createdAt: true,
-      updatedAt: false,
+      updatedAt: true,
       currentTime: () => dayjs().unix()
     }
   }

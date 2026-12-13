@@ -41,3 +41,8 @@ export enum CustomerEnumType {
   review = 'review',
   other = 'other'
 }
+
+export enum LoginHistoryStatus {
+  success = 'success',
+  failed = 'failed'
+}

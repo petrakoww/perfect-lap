@@ -13,7 +13,8 @@ const customerRequestShema = new Schema<ICustomerRequest>(
       enum: Object.values(CustomerEnumType)
     },
     message: { type: String, required: true, trim: true, maxlength: 4000 },
-    responded: { type: Boolean, default: false }
+    responded: { type: Boolean, default: false },
+    createdAt: { type: Number }
   },
   {
     versionKey: false,

@@ -1,5 +1,6 @@
 import { gerCarDataFromUrl } from '../utils/gerCarDataFromUrl.js'
-import type ICar from '~/types/models/ICar.js'
+import type ICar from '../types/models/ICar.js'
+import IUser from '../types/models/IUser.js'
 
 export type MobileBgFuelType =
   | 'Бензинов'
@@ -42,3 +43,9 @@ export interface IGetCarsResponse {
   cars: ICar[]
   pagination: IPagination
 }
+
+export type AuthenticateResponse = {
+  id: IUser<string>['_id']
+  email: IUser['email']
+  title: IUser['role']
+} | null

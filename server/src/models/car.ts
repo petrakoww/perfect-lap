@@ -74,7 +74,8 @@ const carSchema = new Schema<ICar>(
       enum: Object.values(CarStatus),
       default: CarStatus.available
     },
-    isFrost: { type: Boolean }
+    isFrost: { type: Boolean },
+    createdAt: { type: Number },
   },
   {
     versionKey: false,

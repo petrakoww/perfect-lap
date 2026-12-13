@@ -8,6 +8,7 @@ import { Database, Resource } from '@adminjs/mongoose'
 import { Car } from '../models/car.js'
 import { User } from '../models/user.js'
 import { CustomerRequest } from '../models/customerRequest.js'
+import { LoginHistory } from '../models/loginHistory.js'
 import { gerCarDataFromUrl } from '../utils/gerCarDataFromUrl.js'
 import { CarWebsite, UserRoles } from '../enums/common.js'
 import {
@@ -337,6 +338,47 @@ const options: AdminJSOptions = {
           edit: { before: async (request) => await hashPassword(request) }
         }
       }
+    },
+
+    {
+      resource: LoginHistory,
+      options: {
+        properties: {
+          _id: { isVisible: false },
+          createdAt: {
+            isVisible: { edit: false, show: true, list: true, filter: true },
+            position: 1,
+            type: 'datetime'
+          }
+        },
+        actions: {
+          list: {
+            before: async (request) => {
+              if (request.query) {
+                request.query = sanitizeQuery(request.query, ['createdAt'])
+              }
+
+              return request
+            },
+            after: async (response: any) => {
+              response.records.forEach((record: any) => {
+                record.params.createdAt = unixWithMilliseconds(
+                  record.params.createdAt
+                )
+              })
+              return response
+            }
+          },
+          show: {
+            after: async (response: any) => {
+              response.record.params.createdAt = unixWithMilliseconds(
+                response.record.params.createdAt
+              )
+              return response
+            }
+          }
+        }
+      }
     }
   ],
 
@@ -355,7 +397,7 @@ const options: AdminJSOptions = {
   },
 
   rootPath: '/admin',
-  logoutPath: '/admin/logout',
+  logoutPath: '/admin/logout'
 }
 
 export const adminOptions = new AdminJS(options)
