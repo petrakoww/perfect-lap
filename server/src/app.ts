@@ -1,4 +1,3 @@
-//todo validations
 //todo emails - send and receive
 import 'dotenv/config'
 import express from 'express'
