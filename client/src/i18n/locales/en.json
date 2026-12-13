@@ -1,0 +1,197 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "vehicles": "Vehicles",
+    "aboutUs": "About Us",
+    "howItWorks": "How It Works",
+    "contacts": "Contact"
+  },
+  "hero": {
+    "headline": "Cars Without Compromise",
+    "yourCar": "YOUR CAR.",
+    "ourPassion": "OUR PASSION.",
+    "subheadline": "We Take Care of Everything Else.",
+    "description": "Importing carefully selected vehicles from Germany, professional diagnostics, repairs, and maintenance. From your very first choice to every mile ahead.",
+    "requestCar": "Request a Car",
+    "checkServices": "Explore Our Services"
+  },
+  "services": {
+    "sectionInfo": "What We Do",
+    "title": "EVERYTHING FOR\nYOUR CAR.",
+    "description": "We provide complete automotive care — from finding the right vehicle to maintaining it long after your purchase.",
+    "service1": {
+      "title": "Car Imports from Germany",
+      "description": "Searching, selecting, inspecting, and delivering vehicles tailored to your requirements and budget."
+    },
+    "service2": {
+      "title": "Repairs & Maintenance",
+      "description": "Diagnostics, mechanical repairs, and routine maintenance with attention to every detail."
+    },
+    "service3": {
+      "title": "Pre-Purchase Inspection",
+      "description": "A thorough assessment of the vehicle's condition and history to help you make an informed decision."
+    }
+  },
+  "inventory": {
+    "sectionInfo": "Featured Selection",
+    "title": "AVAILABLE\nVEHICLES.",
+    "description": "Explore the vehicles we currently have available. For more information or to arrange a viewing, send us an inquiry.",
+    "filters": {
+      "brand": {
+        "placeholder": "Search by make or model..."
+      },
+      "fuel": {
+        "options": {
+          "all": "All Fuel Types",
+          "petrol": "Petrol",
+          "diesel": "Diesel",
+          "hybrid": "Hybrid",
+          "plugInHybrid": "Plug-in Hybrid",
+          "electric": "Electric",
+          "lpg": "LPG",
+          "cng": "CNG",
+          "hydrogen": "Hydrogen",
+          "other": "Other"
+        }
+      }
+    },
+    "sort": {
+      "options": {
+        "newest": "Most Recent",
+        "priceAsc": "Price: Low → High",
+        "priceDesc": "Price: High → Low",
+        "yearAsc": "Year: Oldest → Newest",
+        "yearDesc": "Year: Newest → Oldest"
+      }
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "loading": "Loading vehicles...",
+    "loadingError": "An error occurred while loading the vehicles. Please try again later.",
+    "noMatchingVehicles": "No vehicles match your selected criteria.",
+    "noAvailableVehicles": "There are currently no vehicles available. Contact us for a custom car import.",
+    "carStatus": {
+      "available": "Available",
+      "reserved": "Reserved",
+      "sold": "Sold",
+      "featured": "Featured"
+    },
+    "fuelTypes": {
+      "petrol": "Petrol",
+      "diesel": "Diesel",
+      "electric": "Electric",
+      "hybrid": "Hybrid",
+      "plugInHybrid": "Plug-in Hybrid",
+      "hydrogen": "Hydrogen",
+      "lpg": "LPG",
+      "cng": "CNG",
+      "other": "Other"
+    },
+    "gearboxTypes": {
+      "automatic": "Automatic",
+      "manual": "Manual",
+      "semiAutomatic": "Semi-Automatic",
+      "other": "Other"
+    },
+    "hp": "hp",
+    "km": "km",
+    "year": "",
+    "view": "View Details",
+    "carInquiry": "I'm interested in the {{title}} ({{year}}, €{{price}}). Please contact me."
+  },
+  "aboutUs": {
+    "sectionInfo": "About Perfect Lap",
+    "title": "MORE THAN CARS.\nCONFIDENCE ON THE ROAD.",
+    "description": "At Perfect Lap, we believe a great car starts with the right choice and continues with exceptional care. We approach every request individually — with transparency, responsibility, and close attention to each vehicle's technical condition.",
+    "list": {
+      "item1": "Personalized Selection to Match Your Budget",
+      "item2": "Transparent Communication at Every Step",
+      "item3": "Ongoing Support After Delivery"
+    },
+    "contactUs": "Get in Touch"
+  },
+  "process": {
+    "sectionInfo": "A Simple Process",
+    "title": "FROM VISION TO KEYS.",
+    "description": "Clear steps. No unnecessary complications.",
+    "steps": {
+      "step1": {
+        "title": "Your Inquiry",
+        "description": "Tell us what kind of car you're looking for, your budget, and what matters most to you."
+      },
+      "step2": {
+        "title": "Selection & Inspection",
+        "description": "We search for suitable vehicles and arrange the necessary inspections."
+      },
+      "step3": {
+        "title": "Delivery",
+        "description": "We organize the purchasing process and transportation to Bulgaria."
+      },
+      "step4": {
+        "title": "After-Sales Care",
+        "description": "We assist with diagnostics, maintenance, and repairs whenever needed."
+      }
+    }
+  },
+  "readyForNextCar": {
+    "title": "READY FOR YOUR NEXT CAR?",
+    "description": "Tell us what you're looking for. We'll help you take the next step."
+  },
+  "contacts": {
+    "sectionInfo": "Contact",
+    "title": "LET'S TALK\nABOUT YOUR CAR.",
+    "description": "Send us an inquiry about importing, inspecting, or repairing a vehicle. We'll figure out the next steps together."
+  },
+  "contactForm": {
+    "submitSuccess": "Your inquiry was sent successfully. Thank you!",
+    "submitError": "We couldn't send your inquiry. Please try again.",
+    "emptyFieldsError": "Please fill in all required fields.",
+    "fields": {
+      "name": {
+        "label": "Name",
+        "placeholder": "Enter your name"
+      },
+      "phone": {
+        "label": "Phone",
+        "placeholder": "Enter your phone number"
+      },
+      "service": {
+        "label": "I'm Interested In",
+        "placeholder": "Select a service",
+        "options": {
+          "import": "Car Import",
+          "buy": "Buying a Car",
+          "inspection": "Pre-Purchase Inspection",
+          "repair": "Repairs & Maintenance",
+          "other": "Other"
+        }
+      },
+      "message": {
+        "label": "How Can We Help?",
+        "placeholder": "Make, model, budget, or a description of the issue..."
+      }
+    }
+  },
+  "models": {
+    "car": {
+      "brand": "Make",
+      "model": "Model",
+      "year": "Year",
+      "odometer": "Mileage",
+      "fuelType": "Fuel Type",
+      "gearboxType": "Transmission",
+      "power": "Power",
+      "status": "Status"
+    }
+  },
+  "common": {
+    "makeARequest": "Send an Inquiry",
+    "allRightsReserved": "All rights reserved.",
+    "description": "Description",
+    "viewIn": "View on {{site}}",
+    "vehicles": "Vehicles"
+  }
+}

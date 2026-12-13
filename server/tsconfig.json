@@ -1,0 +1,44 @@
+{
+  "compilerOptions": {
+    // Language
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+
+    // Modules
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+
+    // Project structure
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "paths": {
+      "~/*": ["./src/*"]
+    },
+
+    // Type checking
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noUncheckedIndexedAccess": true,
+    "forceConsistentCasingInFileNames": true,
+
+    // Compatibility
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+
+    // Output
+    "sourceMap": true,
+    "removeComments": true,
+    "noEmitOnError": true,
+
+    // Performance
+    "incremental": true,
+    "tsBuildInfoFile": "./node_modules/.cache/tsbuildinfo",
+    "jsx": "react"
+  },
+
+  "include": ["src/**/*.ts", "src/**/*.tsx"],
+  "exclude": ["node_modules", "dist", "static"]
+}

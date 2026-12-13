@@ -1,0 +1,1 @@
+export const NotAssigned = 'N/A'

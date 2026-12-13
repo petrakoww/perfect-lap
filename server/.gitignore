@@ -1,0 +1,9 @@
+node_modules/
+.env
+static/cars/*.png
+!static/cars/.gitkeep
+storage
+.DS_Store
+dist/
+.env.*
+dist.zip
