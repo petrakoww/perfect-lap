@@ -970,8 +970,9 @@ footer .logo-image {
   position: fixed;
   right: 28px;
   bottom: 28px;
-  width: 48px;
-  height: 48px;
+  width: 64px;
+  height: 64px;
+  padding: 0;
   border-radius: 50%;
   border: 1px solid #ffffff4a;
   background: #111822e0;
@@ -998,6 +999,14 @@ footer .logo-image {
 
 .back-to-top:hover {
   background: var(--red);
+}
+
+.back-to-top__tire {
+  width: 58px;
+  height: 58px;
+  display: block;
+  place-self: center;
+  will-change: transform;
 }
 
 /* ========== Footer ========== */
@@ -1508,8 +1517,11 @@ footer {
   .back-to-top {
     right: 16px;
     bottom: 16px;
-    width: 42px;
-    height: 42px;
-    font-size: 20px;
+    width: 52px;
+    height: 52px;
+  }
+  .back-to-top__tire {
+    width: 48px;
+    height: 48px;
   }
 }
