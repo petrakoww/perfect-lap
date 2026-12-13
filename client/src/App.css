@@ -921,6 +921,10 @@ footer .logo-image {
   letter-spacing: 0.04em;
 }
 
+.form .required-mark {
+  color: var(--red);
+}
+
 .form input,
 .form select,
 .form textarea {

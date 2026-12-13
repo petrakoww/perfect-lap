@@ -5,8 +5,8 @@ import dayjs from 'dayjs'
 
 const customerRequestShema = new Schema<ICustomerRequest>(
   {
-    name: { type: String, required: true, trim: true, maxlength: 60 },
-    phone: { type: String, required: true, trim: true, maxlength: 20 },
+    email: { type: String, required: true, trim: true, maxlength: 60 },
+    phone: { type: String, trim: true, maxlength: 20 },
     service: {
       type: String,
       required: true,

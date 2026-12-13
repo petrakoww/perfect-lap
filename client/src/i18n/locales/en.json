@@ -148,11 +148,21 @@
   "contactForm": {
     "submitSuccess": "Your inquiry was sent successfully. Thank you!",
     "submitError": "We couldn't send your inquiry. Please try again.",
-    "emptyFieldsError": "Please fill in all required fields.",
+    "validationErrors": {
+      "EMAIL_CANNOT_BE_EMPTY": "Please enter your email address.",
+      "INVALID_EMAIL": "Please enter a valid email address.",
+      "EMAIL_IS_INVALID": "Email cannot be longer than 60 characters.",
+      "PHONE_IS_INVALID": "Phone cannot be longer than 20 characters.",
+      "SERVICE_CANNOT_BE_EMPTY": "Please select a service.",
+      "SERVICE_IS_INVALID": "Please select a valid service.",
+      "MESSAGE_CANNOT_BE_EMPTY": "Please enter a message.",
+      "MESSAGE_IS_INVALID": "Please enter a valid message.",
+      "MESSAGE_IS_TOO_LONG": "Message cannot be longer than 4000 characters."
+    },
     "fields": {
-      "name": {
-        "label": "Name",
-        "placeholder": "Enter your name"
+      "email": {
+        "label": "Email",
+        "placeholder": "Enter your email"
       },
       "phone": {
         "label": "Phone",

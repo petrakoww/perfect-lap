@@ -9,7 +9,7 @@ import {
 import { CustomerEnumType } from "../enums/common";
 
 interface ContactFormData {
-  name: string;
+  email: string;
   phone: string;
   service: keyof typeof CustomerEnumType;
   message: string;
@@ -23,7 +23,7 @@ interface ContactFormContextType {
 }
 
 const initialFormData: ContactFormData = {
-  name: "",
+  email: "",
   phone: "",
   service: CustomerEnumType.import,
   message: "",

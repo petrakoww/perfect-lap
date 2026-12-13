@@ -22,10 +22,6 @@ export const ContactForm = () => {
     event.preventDefault();
 
     if (isSubmitting) return;
-    if (!formData.name || !formData.phone || !formData.message) {
-      setFormResult(t("contactForm.emptyFieldsError"));
-      return;
-    }
 
     setIsSubmitting(true);
     setFormResult("");
@@ -40,8 +36,19 @@ export const ContactForm = () => {
         },
       );
 
+      const data = (await response.json().catch(() => null)) as {
+        actionResult?: string;
+        error?: string;
+      } | null;
+
       if (!response.ok) {
-        throw new Error("Failed to send message");
+        const errorCode = data?.actionResult || data?.error || "submitError";
+        setFormResult(
+          t(`contactForm.validationErrors.${errorCode}`, {
+            defaultValue: t("contactForm.submitError"),
+          }),
+        );
+        return;
       }
 
       resetFormData();
@@ -57,30 +64,44 @@ export const ContactForm = () => {
     <form className="form" onSubmit={handleFormSubmit}>
       <div className="two">
         <label>
-          {t("contactForm.fields.name.label")}
+          <span>
+            {t("contactForm.fields.email.label")}{" "}
+            <span className="required-mark" aria-hidden="true">
+              *
+            </span>
+          </span>
           <input
-            name="name"
-            placeholder={t("contactForm.fields.name.placeholder")}
+            type="email"
+            name="email"
+            autoComplete="email"
+            placeholder={t("contactForm.fields.email.placeholder")}
             required
-            value={formData.name}
+            value={formData.email}
             onChange={handleFormChange}
           />
         </label>
         <label>
           {t("contactForm.fields.phone.label")}
           <input
+            type="tel"
             name="phone"
+            autoComplete="tel"
             placeholder={t("contactForm.fields.phone.placeholder")}
-            required
             value={formData.phone}
             onChange={handleFormChange}
           />
         </label>
       </div>
       <label>
-        {t("contactForm.fields.service.label")}
+        <span>
+          {t("contactForm.fields.service.label")}{" "}
+          <span className="required-mark" aria-hidden="true">
+            *
+          </span>
+        </span>
         <select
           name="service"
+          required
           value={formData.service}
           onChange={handleFormChange}
         >
@@ -102,7 +123,12 @@ export const ContactForm = () => {
         </select>
       </label>
       <label>
-        {t("contactForm.fields.message.label")}
+        <span>
+          {t("contactForm.fields.message.label")}{" "}
+          <span className="required-mark" aria-hidden="true">
+            *
+          </span>
+        </span>
         <textarea
           name="message"
           required

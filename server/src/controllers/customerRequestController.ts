@@ -3,11 +3,10 @@ import { CustomerRequest } from '../models/customerRequest.js'
 
 export const postCustomerRequest = async (
   req: Request<any>,
-  res: Response<any>,
+  res: Response<{ actionResult: 'success' | 'failed' }>,
   next: NextFunction
 ) => {
   try {
-    // todo add validator
     const customerRequest = await CustomerRequest.create(req.body)
     if (!customerRequest) {
       return res.status(500).json({ actionResult: 'failed' })
