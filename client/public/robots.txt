@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Host: https://perfectlap.bg
+
+Sitemap: https://perfectlap.bg/sitemap.xml
